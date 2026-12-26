@@ -1,0 +1,26 @@
+[
+  [
+    "Research steward",
+    "Check how closely the selected publications answer the question. Identify missing outcomes, selection bias, search limits and candidates that still require source verification."
+  ],
+  [
+    "Evidence analyst",
+    "For each reported value, verify its locator, context, unit, scale, material and reporting basis. Keep conventional controls and experimental measurements distinct."
+  ],
+  [
+    "Scale reviewer",
+    "Identify which claims concern laboratory observations, practical demonstrations or commercial use. Flag unmeasured transitions and possible dependence among outcomes from a shared study."
+  ],
+  [
+    "Impact analyst",
+    "Compare only records with compatible functional units, boundaries, comparators, currency year and scope. Separate measured environmental outcomes from model estimates."
+  ],
+  [
+    "Figure editor",
+    "Review denominators, panel labels, units, missing observations and source coverage. Check that the figure represents the selected records faithfully."
+  ],
+  [
+    "Reproducibility auditor",
+    "Check the exported manifest, included and excluded identifiers, transformations, registered numbers, comparison logic and reviewer history. Identify any discrepancy before interpreting results."
+  ]
+]

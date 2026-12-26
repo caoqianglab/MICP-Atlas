@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="744" viewBox="0 0 1160 744" role="img" aria-labelledby="title desc">
+<title id="title">From a research question to an auditable estimate</title><desc id="desc">A literature search or an imported table supplies records. Each measurement is reviewed separately from its source. The same decisions govern the selected analysis and its archive.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g fill="none" stroke="black" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<text x="25" y="48" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="35" font-weight="bold" font-style="italic">a</text>
+<text x="66" y="48" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="31" font-weight="bold">Acquisition and measurement review</text>
+<path d="M25 65L1135 65" stroke-width="1.4" fill="none" />
+<rect x="25" y="93" width="330" height="101" rx="6" stroke-width="2" fill="white"/>
+<g transform="translate(72,144) scale(0.93)">
+<rect x="-26" y="-27" width="35" height="46" rx="2" stroke-width="2" fill="white"/>
+<rect x="-20" y="-21" width="35" height="46" rx="2" stroke-width="2" fill="white"/>
+<path d="M-13 -12h20M-13 -5H-3M-13 2h5M-13 9h4M-13 16h10" stroke-width="1.6" fill="none" />
+<circle cx="10" cy="4" r="13" stroke-width="2.5" fill="white"/>
+<path d="M19 14l11 12" stroke-width="4" fill="none" />
+<path d="M3 3q1 -6 7 -6" stroke-width="1.6" fill="none" />
+</g>
+<text x="118" y="135" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="23" font-weight="bold" data-max="230">Research question</text>
+<text x="118" y="166" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="20" data-max="229">Search public indexes</text>
+<rect x="25" y="228" width="330" height="101" rx="6" stroke-width="2" fill="white"/>
+<g transform="translate(72,279) scale(0.93)">
+<rect x="-28" y="-22" width="56" height="44" rx="2" stroke-width="2" fill="white"/>
+<path d="M-28 -10H28M-28 1H28M-28 12H28M-11 -10V22M9 -10V22" stroke-width="1.7" fill="none" />
+<path d="M-22 -16h9m6 0h10m6 0h11" stroke-width="2.5" fill="none" />
+</g>
+<text x="118" y="270" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="23" font-weight="bold" data-max="230">Local measurements</text>
+<text x="118" y="301" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="20" data-max="229">Import a CSV or TSV file</text>
+<path d="M355 144H383V278H355" stroke-width="2" fill="none" />
+<path d="M383 211L405 211" stroke-width="2" fill="none" />
+<path d="M403 206L414 211l-11 5Z" stroke-width="1" fill="black" />
+<rect x="416" y="93" width="322" height="236" rx="6" stroke-width="2" fill="white"/>
+<text x="577" y="133" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="26" font-weight="bold">Build the record</text>
+<path d="M438 152L716 152" stroke-width="1.1" fill="none" />
+<text x="435" y="187" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="21" font-style="italic" data-max="79">Origin</text>
+<text x="524" y="187" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="21" data-max="201">Study and location</text>
+<text x="435" y="224" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="21" font-style="italic" data-max="79">Quantity</text>
+<text x="524" y="224" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="21" data-max="201">Value and unit</text>
+<text x="435" y="261" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="21" font-style="italic" data-max="79">Context</text>
+<text x="524" y="261" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="21" data-max="201">Material and scale</text>
+<text x="435" y="298" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="21" font-style="italic" data-max="79">Basis</text>
+<text x="524" y="298" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="21" data-max="201">Outcome definition</text>
+<path d="M738 211L785 211" stroke-width="2" fill="none" />
+<path d="M783 206L794 211l-11 5Z" stroke-width="1" fill="black" />
+<rect x="796" y="93" width="339" height="236" rx="6" stroke-width="2" fill="white"/>
+<g transform="translate(838,127) scale(0.72)">
+<path d="M-24 -26H4L17 -13V24H-24Z M4 -26v13h13 M-16 -16h11M-16 -7h25M-16 2H3M-16 11h13" stroke-width="2" fill="none" />
+<circle cx="13" cy="13" r="16" stroke-width="2.4" fill="white"/>
+<path d="M5 13l6 6 11 -13" stroke-width="3.4" fill="none" />
+</g>
+<text x="873" y="135" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="25" font-weight="bold" data-max="252">Review each value</text>
+<path d="M818 152L1113 152" stroke-width="1.1" fill="none" />
+<text x="965" y="187" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22" data-max="318">Check the source passage,</text>
+<text x="965" y="218" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22" data-max="318">units and comparator.</text>
+<text x="965" y="249" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22" data-max="318">Retain the reported value.</text>
+<text x="965" y="300" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="21" font-style="italic" data-max="317">Pending  /  Include  /  Exclude</text>
+<path d="M965 329V355H579" stroke-width="2" fill="none" />
+<path d="M579 355L579 387" stroke-width="2" fill="none" />
+<path d="M574 385L579 396l5 -11Z" stroke-width="1" fill="black" />
+<text x="787" y="383" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="20" font-style="italic">Reviewed records</text>
+<text x="25" y="397" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="35" font-weight="bold" font-style="italic">b</text>
+<text x="66" y="397" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="31" font-weight="bold">Source selection and analysis</text>
+<path d="M25 414L1135 414" stroke-width="1.4" fill="none" />
+<rect x="25" y="443" width="328" height="203" rx="6" stroke-width="2" fill="white"/>
+<g transform="translate(66,482) scale(0.78)">
+<path d="M-28 -21Q-12 -25 0 -16Q12 -25 28 -21V20Q12 16 0 24Q-12 16 -28 20Z M0 -16V24" stroke-width="2" fill="none" />
+<path d="M-21 -11q7 -1 14 3M7 -8q7 -4 14 -3" stroke-width="1.7" fill="none" />
+<path d="M-21 -3q7 -1 14 3M7 0q7 -4 14 -3" stroke-width="1.7" fill="none" />
+<path d="M-21 5q7 -1 14 3M7 8q7 -4 14 -3" stroke-width="1.7" fill="none" />
+</g>
+<text x="103" y="490" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="24" font-weight="bold" data-max="242">Screen sources</text>
+<path d="M45 516L333 516" stroke-width="1.1" fill="none" />
+<text x="189" y="552" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22" data-max="306">Inspect each concern.</text>
+<text x="189" y="584" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22" data-max="306">Select eligible sources.</text>
+<text x="189" y="616" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22" data-max="306">Keep individual exclusions.</text>
+<rect x="416" y="443" width="328" height="203" rx="6" stroke-width="2" fill="white"/>
+<g transform="translate(457,482) scale(0.78)">
+<path d="M-26 -25v49h54M-17 7h17m6 0h16M-17 -13H2m8 0h13M-17 17h9m8 0h23M-17 -3h6m8 0h26" stroke-width="1.8" fill="none" />
+<circle cx="3" cy="7" r="3" stroke-width="1.5" fill="black"/>
+<circle cx="6" cy="-13" r="3" stroke-width="1.5" fill="black"/>
+<circle cx="-4" cy="17" r="3" stroke-width="1.5" fill="black"/>
+<circle cx="-7" cy="-3" r="3" stroke-width="1.5" fill="black"/>
+</g>
+<text x="494" y="490" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="24" font-weight="bold" data-max="242">Assess sensitivity</text>
+<path d="M436 516L724 516" stroke-width="1.1" fill="none" />
+<text x="580" y="552" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22" data-max="306">Group comparable values.</text>
+<text x="580" y="584" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22" data-max="306">Compare estimates with</text>
+<text x="580" y="616" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22" data-max="306">and without flagged sources.</text>
+<rect x="807" y="443" width="328" height="203" rx="6" stroke-width="2" fill="white"/>
+<g transform="translate(848,482) scale(0.78)">
+<rect x="-24" y="-7" width="48" height="32" rx="2" stroke-width="2" fill="white"/>
+<rect x="-28" y="-14" width="56" height="9" rx="1" stroke-width="2" fill="white"/>
+<path d="M-20 -15v-7h40v7M-14 -22v-6h28v6M-8 2v7h16V2H-8" stroke-width="2" fill="none" />
+</g>
+<text x="885" y="490" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="24" font-weight="bold" data-max="242">Archive the results</text>
+<path d="M827 516L1115 516" stroke-width="1.1" fill="none" />
+<text x="971" y="552" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22" data-max="306">Export the project, tables,</text>
+<text x="971" y="584" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22" data-max="306">decisions and figures.</text>
+<text x="971" y="616" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22" data-max="306">Recalculate from the archive.</text>
+<path d="M353 548L405 548" stroke-width="2" fill="none" />
+<path d="M403 543L414 548l-11 5Z" stroke-width="1" fill="black" />
+<path d="M744 548L796 548" stroke-width="2" fill="none" />
+<path d="M794 543L805 548l-11 5Z" stroke-width="1" fill="black" />
+<path d="M25 676L1135 676" stroke-width="1.3" fill="none" />
+<text x="25" y="715" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="23" font-weight="bold">Eligibility rule</text>
+<text x="201" y="715" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="23" data-max="929">A record enters the analysis only when both the measurement and its source are eligible.</text>
+</g></svg>

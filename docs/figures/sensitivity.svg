@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="646" viewBox="0 0 1160 646" role="img" aria-labelledby="title desc">
+<title id="title">Hydraulic conductivity in treated sand</title><desc id="desc">The same reviewed values were used in four scenarios. Removing all flagged sources yielded 24.50 and allowing all yielded 12.45 in units of 10 to the negative sixth metres per second.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g fill="none" stroke="black" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<text x="25" y="45" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="35" font-weight="bold" font-style="italic">a</text>
+<text x="66" y="45" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="31" font-weight="bold">Review of the retrieved measurements</text>
+<path d="M25 62L1135 62" stroke-width="1.4" fill="none" />
+<rect x="25" y="86" width="328" height="107" rx="6" stroke-width="2" fill="white"/>
+<text x="189" y="132" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="27" font-weight="bold" data-max="310">31  candidates</text>
+<text x="189" y="169" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22" data-max="310">5 studies with values</text>
+<rect x="416" y="86" width="328" height="107" rx="6" stroke-width="2" fill="white"/>
+<text x="580" y="132" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="27" font-weight="bold" data-max="310">19  accepted values</text>
+<text x="580" y="169" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22" data-max="310">12 individual exclusions</text>
+<rect x="807" y="86" width="328" height="107" rx="6" stroke-width="2" fill="white"/>
+<text x="971" y="132" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="27" font-weight="bold" data-max="310">12  reference values</text>
+<text x="971" y="169" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22" data-max="310">7 withheld by source</text>
+<path d="M353 140L405 140" stroke-width="2" fill="none" />
+<path d="M403 135L414 140l-11 5Z" stroke-width="1" fill="black" />
+<path d="M744 140L796 140" stroke-width="2" fill="none" />
+<path d="M794 135L805 140l-11 5Z" stroke-width="1" fill="black" />
+<text x="25" y="257" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="35" font-weight="bold" font-style="italic">b</text>
+<text x="66" y="257" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="31" font-weight="bold">Sensitivity to the inclusion of flagged sources</text>
+<path d="M25 274L1135 274" stroke-width="1.4" fill="none" />
+<text x="25" y="321" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="22" font-weight="bold">Flagged sources allowed</text>
+<text x="333" y="321" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22" font-weight="bold">Studies</text>
+<text x="436" y="321" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22" font-weight="bold">Values</text>
+<text x="686" y="321" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22" font-weight="bold">Median of study medians</text>
+<text x="957" y="321" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22" font-weight="bold">Estimate</text>
+<text x="1080" y="321" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22" font-weight="bold">Change</text>
+<path d="M25 337L1135 337" stroke-width="1.3" fill="none" />
+<path d="M530.0 348V545" stroke-width="1" fill="none" stroke-dasharray="3 6"/>
+<path d="M530.0 546L530.0 552" stroke-width="1.2" fill="none" />
+<text x="530.0" y="575" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="19">0</text>
+<path d="M591.0 348V545" stroke-width="1" fill="none" stroke-dasharray="3 6"/>
+<path d="M591.0 546L591.0 552" stroke-width="1.2" fill="none" />
+<text x="591.0" y="575" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="19">5</text>
+<path d="M652.0 348V545" stroke-width="1" fill="none" stroke-dasharray="3 6"/>
+<path d="M652.0 546L652.0 552" stroke-width="1.2" fill="none" />
+<text x="652.0" y="575" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="19">10</text>
+<path d="M713.0 348V545" stroke-width="1" fill="none" stroke-dasharray="3 6"/>
+<path d="M713.0 546L713.0 552" stroke-width="1.2" fill="none" />
+<text x="713.0" y="575" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="19">15</text>
+<path d="M774.0 348V545" stroke-width="1" fill="none" stroke-dasharray="3 6"/>
+<path d="M774.0 546L774.0 552" stroke-width="1.2" fill="none" />
+<text x="774.0" y="575" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="19">20</text>
+<path d="M835.0 348V545" stroke-width="1" fill="none" stroke-dasharray="3 6"/>
+<path d="M835.0 546L835.0 552" stroke-width="1.2" fill="none" />
+<text x="835.0" y="575" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="19">25</text>
+<path d="M896.0 348V545" stroke-width="1" fill="none" stroke-dasharray="3 6"/>
+<path d="M896.0 546L896.0 552" stroke-width="1.2" fill="none" />
+<text x="896.0" y="575" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="19">30</text>
+<path d="M530.0 546L896.0 546" stroke-width="1.4" fill="none" />
+<text x="25" y="376" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="23">None</text>
+<text x="333" y="376" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="23">2</text>
+<text x="436" y="376" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="23">12</text>
+<path d="M530.0 369L828.9 369" stroke-width="1.5" fill="none" />
+<circle cx="828.9" cy="369" r="8" stroke-width="2.7" fill="white"/>
+<text x="957" y="376" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="23" font-weight="bold">24.50</text>
+<text x="1080" y="376" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22">Reference</text>
+<text x="25" y="424" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="23">S6 only</text>
+<text x="333" y="424" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="23">3</text>
+<text x="436" y="424" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="23">18</text>
+<path d="M530.0 417L798.4 417" stroke-width="1.5" fill="none" />
+<circle cx="798.4" cy="417" r="7" stroke-width="2" fill="black"/>
+<text x="957" y="424" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="23">22.00</text>
+<text x="1080" y="424" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22">−10.20%</text>
+<text x="25" y="472" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="23">S8 only</text>
+<text x="333" y="472" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="23">3</text>
+<text x="436" y="472" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="23">13</text>
+<path d="M530.0 465L798.4 465" stroke-width="1.5" fill="none" />
+<circle cx="798.4" cy="465" r="7" stroke-width="2" fill="black"/>
+<text x="957" y="472" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="23">22.00</text>
+<text x="1080" y="472" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22">−10.20%</text>
+<text x="25" y="520" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="23">All three sources</text>
+<text x="333" y="520" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="23">4</text>
+<text x="436" y="520" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="23">19</text>
+<path d="M530.0 513L681.89 513" stroke-width="1.5" fill="none" />
+<circle cx="681.89" cy="513" r="7" stroke-width="2" fill="black"/>
+<text x="957" y="520" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="23" font-weight="bold">12.45</text>
+<text x="1080" y="520" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="22" font-weight="bold">−49.18%</text>
+<text x="711" y="613" text-anchor="middle" fill="black" stroke="none" font-family="Times New Roman" font-size="23">Hydraulic conductivity  (10⁻⁶ m/s)</text>
+<text x="25" y="615" text-anchor="start" fill="black" stroke="none" font-family="Times New Roman" font-size="21" font-style="italic">S14 contributed no eligible value.</text>
+</g></svg>

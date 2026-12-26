@@ -1,0 +1,9 @@
+local/
+runtime/
+.venv/
+.snakemake/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+.env
