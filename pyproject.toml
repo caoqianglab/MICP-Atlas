@@ -1,6 +1,7 @@
 [project]
 name = "micp-atlas"
 version = "2.1.1"
+license = "MIT"
 description = "Question-led evidence and material performance workbench"
 requires-python = ">=3.11,<3.14"
 dependencies = []

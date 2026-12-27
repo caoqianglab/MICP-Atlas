@@ -45,3 +45,11 @@ The two additions also illustrate distinct evidence decisions. In [S6](https://d
 | Run from source or verify the distribution | [Technical setup](docs/setup.md) · [Release files and checksums](https://github.com/caoqianglab/MICP-Atlas/releases/tag/v2.1.1) · [Attribution](NOTICE.md) |
 
 **From a change in the estimate, follow the evidence back to the study, the group and the exact place where the value was reported.**
+
+## License and citation
+
+MICP Atlas is distributed under the [MIT License](LICENSE). Commercial use, modification and redistribution are permitted. Copies or substantial portions of the software must retain the copyright and permission notices. The [source and distribution notes](NOTICE.md) identify third-party software and data and their respective terms.
+
+If you use MICP Atlas in research, we welcome a citation to the version you used. Citation is voluntary. [Citation metadata](CITATION.cff) is available for reference managers.
+
+> caoqianglab. (2026). *MICP Atlas* (Version 2.1.1) [Computer software]. GitHub. https://github.com/caoqianglab/MICP-Atlas/releases/tag/v2.1.1
